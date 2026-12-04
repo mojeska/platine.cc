@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Platine Support</title>
-  <meta name="description" content="Help with Platine, the writing app for iPad.">
+  <title>Platine Help</title>
+  <meta name="description" content="How to use Platine, the quiet writing app for iPad and Mac, and answers to common questions.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,40 +12,122 @@
   <header>
     <nav>
       <a href="index.html">Platine</a>
-      <a href="support.html">Support</a>
+      <a href="support.html">Help</a>
       <a href="privacy.html">Privacy</a>
     </nav>
   </header>
 
-  <h1>Support</h1>
-  <p class="lede">Answers to common questions, and how to reach a person.</p>
+  <h1>Help</h1>
+  <p class="lede">How Platine works, and answers to common questions. Platine runs on iPad and Mac; where they differ, both are described.</p>
 
   <div class="card">
-    <p><strong>Need help?</strong> Email <a href="mailto:hello@platine.cc">hello@platine.cc</a>. Say which iPad and iPadOS version you have, and what you were doing when the problem happened. Please don’t send the text of your drafts unless you want to.</p>
+    <p><strong>Need a person?</strong> In Platine, open Settings › Help &amp; Privacy › <em>Contact Support</em>, or email <a href="mailto:hello@platine.cc">hello@platine.cc</a>. Say what you were doing when the problem happened. Please don’t send the text of your drafts unless you want to.</p>
   </div>
 
-  <h2>Your writing</h2>
+  <p><a href="#start">Getting started</a> · <a href="#writing">Writing</a> · <a href="#library">The library</a> · <a href="#export">Export and print</a> · <a href="#stats">Writing Stats</a> · <a href="#safety">Keeping your work safe</a> · <a href="#elsewhere">Files from other places</a> · <a href="#trackbear">TrackBear</a> · <a href="#keys">Keyboard shortcuts</a></p>
+
+  <h2 id="start">Getting started</h2>
   <dl>
     <dt>Where are my drafts saved?</dt>
-    <dd>On your iPad by default, in the Files app under <em>On My iPad › Platine</em>. To keep them in iCloud Drive instead, open Settings › Storage in Platine and choose iCloud Drive. Platine moves your drafts there and asks you to confirm first.</dd>
+    <dd>The first time you open Platine, it asks: <em>iCloud Drive</em> (your drafts appear on your other iPad and Mac) or <em>On This iPad</em> / <em>On This Mac</em>. You can change it later in Settings › Storage &amp; Version History; Platine moves your drafts and asks you to confirm first.</dd>
+
+    <dt>How do I start a draft?</dt>
+    <dd>Tap <em>New Draft</em> (the + button) in the library, or press ⌘N, give it a title, and start typing. Platine saves as you go; there’s no Save button. To change a title or add a subtitle such as “Book Two”, touch and hold the draft in the library (on the Mac, right-click it) and choose <em>Rename or Add Subtitle…</em></dd>
 
     <dt>What is a .draft file?</dt>
-    <dd>A small folder that holds your text as plain Markdown (<code>text.md</code>) plus your notes and outline (<code>meta.json</code>). Your words are readable in any text editor, even without Platine.</dd>
-
-    <dt>I deleted a draft by mistake.</dt>
-    <dd>Deleted drafts are kept for 30 days. Open Settings › Storage › <em>Recently Deleted</em> and choose Restore.</dd>
-
-    <dt>I made a bad edit, or a draft looks wrong.</dt>
-    <dd>Open the draft, tap the tools button, and choose <em>Version History</em>. Platine keeps its own copies on this iPad: when you open a draft, every ten minutes while you write, when you leave the app, and before any delete, move or restore.</dd>
-
-    <dt>A draft was changed on two devices.</dt>
-    <dd>Platine never silently picks one. It shows both versions and lets you keep either, or both as separate drafts. Both are saved in Version History before you choose.</dd>
+    <dd>A small folder that holds your text as plain Markdown (<code>text.md</code>) and your notes and writing records (<code>meta.json</code>). Your words are readable in any text editor, even without Platine.</dd>
   </dl>
 
-  <h2>Files from other places</h2>
+  <h2 id="writing">Writing</h2>
+  <dl>
+    <dt>Focus</dt>
+    <dd>Choose <em>Focus</em> from the tools menu (the sliders button), or press ⇧⌘F. The line you’re typing stays in the middle of the screen and the lines above fade away. Press Esc or tap <em>Exit Focus</em> to come back.</dd>
+
+    <dt>Bold, italic, headings and quotes</dt>
+    <dd>Platine writes in Markdown: <code>**bold**</code>, <code>*italic*</code>, <code># Heading</code> at the start of a line, and <code>&gt; quote</code>. As you write, the words show in bold or italic and the marks stay in the text, dimmed. ⌘B and ⌘I add or remove the marks for you. To see plain text instead, turn off Settings › <em>Markdown Formatting</em>.</dd>
+
+    <dt>Fonts, page colour and line width</dt>
+    <dd>Settings › <em>Appearance</em>: a typewriter, book serif or system font and its size; a warm paper, soft white or dark page (Automatic follows light and dark mode); and the <em>Line Width</em>, which keeps lines to about 60 or 72 characters in a wide window, or uses the whole width.</dd>
+
+    <dt>Notes</dt>
+    <dd>Tap the Notes button (on the Mac, ⌥⌘N) to keep notes with a draft: characters, places, reminders. They’re saved inside the draft, travel with it, and never appear in your writing.</dd>
+
+    <dt>Expander</dt>
+    <dd>Tools › <em>Expander…</em> lets you set short codes that turn into longer text as you type, such as <code>;hero</code> for a character’s full name.</dd>
+
+    <dt>Find and Replace</dt>
+    <dd>Tools › <em>Find and Replace</em>, or ⌘F (find) and ⌥⌘F (find and replace).</dd>
+
+    <dt>Spelling</dt>
+    <dd>Spell checking and autocorrection start off, so the page stays quiet. Turn them on in Settings › <em>Spelling Suggestions</em>, or from a draft with Tools › <em>Spelling…</em>.</dd>
+
+    <dt>Word count</dt>
+    <dd>Shown at the bottom of the page. Turn off Settings › <em>Word Count</em> to hide it while you write.</dd>
+  </dl>
+
+  <h2 id="library">The library</h2>
+  <dl>
+    <dt>Searching</dt>
+    <dd>Type in the search field (on the Mac, at the top right; ⌘F). Platine finds drafts whose title, subtitle or text contain every word you type, in any order, ignoring capitals and accents. Each result shows the lines that matched.</dd>
+
+    <dt>Selecting several drafts</dt>
+    <dd>Tap <em>Select</em> (the checkmark button), then tick drafts, or use <em>Select All</em>. The bar at the bottom exports or deletes them together. With a search showing, Select All picks only the drafts you see. On the Mac, ⌘A selects all and ⌘⌫ deletes.</dd>
+
+    <dt>Changing the order</dt>
+    <dd>New drafts go to the top. To move one, use its … menu: <em>Move Up</em>, <em>Move Down</em>, or <em>Reorder Drafts</em> to drag them.</dd>
+
+    <dt>Deleting, and getting a draft back</dt>
+    <dd>Swipe left on a draft, or use its … menu. A banner offers <em>Undo</em> for a few seconds (⌘Z works too). After that, deleted drafts are kept for 30 days in Settings › Storage &amp; Version History › <em>Recently Deleted</em>, where you can restore them.</dd>
+  </dl>
+
+  <h2 id="export">Export and print</h2>
+  <dl>
+    <dt>How do I send a draft to someone?</dt>
+    <dd>In a draft, choose Tools › <em>Export</em> (on the Mac, also File › Export) and pick <em>PDF</em>, <em>Word Document</em> or <em>Markdown</em>. On the iPad the share sheet opens, so you can save to Files, mail it or AirDrop it; on the Mac you choose where to save it. To export several drafts at once, select them in the library and use the bar’s <em>Export</em>.</dd>
+
+    <dt>What do the PDF and Word files look like?</dt>
+    <dd>Clean copies for readers: the Markdown marks are taken out, and bold, italic, headings and quotes are kept, at 12 point in your font. Word headings use Word’s own heading styles. Markdown export is your text exactly as written.</dd>
+
+    <dt>Can I include my notes?</dt>
+    <dd>Turn on <em>Include Notes</em> in the Export menu. The notes are added at the end, on a new page. It stays off until you turn it on.</dd>
+
+    <dt>Printing</dt>
+    <dd>Tools › <em>Print…</em> or ⌘P prints the draft in its own font at 12 point, with one-inch margins.</dd>
+  </dl>
+
+  <h2 id="stats">Writing Stats</h2>
+  <dl>
+    <dt>Words written today, goals and streaks</dt>
+    <dd>Turn on Settings › Writing Stats › <em>Show Today’s Words</em>. The library and the bottom of the page show how many words you’ve written today across all your drafts, and Tools › <em>Writing Stats…</em> shows your days and streaks. A <em>Daily Goal</em> is optional. The counts are kept in your drafts, so your iPad and Mac add up the same day.</dd>
+  </dl>
+
+  <h2 id="safety">Keeping your work safe</h2>
+  <dl>
+    <dt>I made a bad edit, or a draft looks wrong.</dt>
+    <dd>Open the draft and choose Tools › <em>Version History</em>. Platine keeps its own copies on each device: when you open a draft, every ten minutes while you write, when you leave the app, and before any delete, move or restore. Settings › Storage &amp; Version History › <em>Version History</em> lists every draft’s copies.</dd>
+
+    <dt>A draft was changed on two devices.</dt>
+    <dd>Platine never silently picks one. A sheet called <em>Choose a Version</em> shows both, with the end of each, and lets you keep either, or both as separate drafts. Both are saved in Version History before you choose. Choosing on one device closes the sheet on the other.</dd>
+
+    <dt>I deleted a draft in the Files app or the Finder.</dt>
+    <dd>Deleting a <code>.draft</code> outside Platine skips Platine’s Recently Deleted, so it won’t be there. Two places to look instead:
+      <ul>
+        <li><strong>Platine’s Version History.</strong> Settings › Storage &amp; Version History › <em>Version History</em> also lists drafts that no longer exist, on any device where the draft was opened. Choose a version, then <em>Restore as New Draft</em>.</li>
+        <li><strong>Where the file went.</strong> The Files app’s <em>Recently Deleted</em>, the Mac’s Trash, or Recently Deleted in iCloud Drive at icloud.com, which keep files for about 30 days.</li>
+      </ul>
+      To be safe, delete drafts in Platine. Removing <code>text.md</code> or <code>meta.json</code> from inside a draft can leave it empty or unreadable; Version History has the text either way.</dd>
+
+    <dt>Does deleting the app delete my drafts?</dt>
+    <dd>Drafts in iCloud Drive stay there. On an iPad, drafts kept <em>On This iPad</em> and that iPad’s Version History are removed with the app, so move them to iCloud Drive or export them first.</dd>
+
+    <dt>A draft I had open was deleted on my other device.</dt>
+    <dd>Platine closes it with a note, and the draft stays in Recently Deleted on both devices. Anything you’d typed that hadn’t synced yet is saved in its Version History.</dd>
+  </dl>
+
+  <h2 id="elsewhere">Files from other places</h2>
   <dl>
     <dt>Can I open files from Dropbox, a server, or another folder?</dt>
-    <dd>Yes. Tap <em>Open</em> in the library, or open the file from the Files app. Platine edits it where it is and lists it under <em>Other Locations</em>. Removing it from that list never deletes the file.</dd>
+    <dd>Yes. Tap <em>Open</em> (the folder button) in the library or press ⌘O, or open the file from the Files app. Platine edits it where it is and lists it under <em>Other Locations</em>. Removing it from that list never deletes the file.</dd>
 
     <dt>Which files can Platine open?</dt>
     <dd>Its own <code>.draft</code> files, Markdown (<code>.md</code>) and plain text (<code>.txt</code>). Markdown and text files must be saved as UTF-8; Platine won’t open other encodings, so it can’t damage them.</dd>
@@ -57,13 +139,23 @@
     <dd>Its location may be offline, or the file was moved or renamed. Reconnect, or open it again with <em>Open</em>. What you wrote in Platine is in Version History either way.</dd>
   </dl>
 
-  <h2>TrackBear</h2>
+  <h2 id="trackbear">TrackBear</h2>
   <dl>
     <dt>How do I connect TrackBear?</dt>
-    <dd>Create an API key in your TrackBear account. In Platine, open Settings › Connections › TrackBear and paste it in. Then, in a draft, open the tools menu, choose TrackBear, and pick the project to count toward.</dd>
+    <dd>Create an API key in your TrackBear account. In Platine, open Settings › Connections › TrackBear and paste it in. Then, in a draft, choose Tools › <em>TrackBear…</em> and pick the project to count toward. Tap <em>Sync</em> to send the words you’ve written.</dd>
 
     <dt>What does Platine send to TrackBear?</dt>
-    <dd>Only when you tap Sync: the date, the number of words written since the last sync, the project, and a note with the draft’s title. Never your writing. See the <a href="privacy.html">privacy policy</a>.</dd>
+    <dd>Only word counts: when you tap Sync, the date, the number of words written since the last sync, the project, and a note with the draft’s title. It also reads your projects and goals to show their totals. Never your writing. See the <a href="privacy.html">privacy policy</a>.</dd>
+  </dl>
+
+  <h2 id="keys">Keyboard shortcuts</h2>
+  <p>On the iPad with a keyboard, Tools › <em>Keyboard Guide…</em> lists them. On the Mac they’re in the menus.</p>
+  <dl>
+    <dt>In a draft</dt>
+    <dd>⇧⌘F Focus · ⌘B bold · ⌘I italic · ⌘F find · ⌥⌘F find and replace · ⌘= and ⌘− text size · ⌥⌘N notes (Mac) · ⌘P print · ⌘Z undo · ⌘[ or Esc back to the library</dd>
+
+    <dt>In the library</dt>
+    <dd>⌘N new draft · ⌘O open from another location · ⌘F search · in Select mode, ⌘A select all and ⌘⌫ delete · ⌘Z undo a delete · ⌘, settings</dd>
   </dl>
 
   <footer>
